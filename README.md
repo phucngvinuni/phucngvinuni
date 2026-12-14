@@ -1,49 +1,41 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=phucngvinuni.phucngvinuni" />
+# Nguyen Hong Phuc
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Nguyen+Hong+Phuc!;" />
-</h1>
+Final-year B.Sc. ECE Student (Rank #1, Cohort 4) at **VinUniversity** | Former Research Intern at **HKU AIoT Lab** (Prof. Chenshu Wu) | Undergrad RA at **ICCL Lab** (VinUniversity & Trinity College Dublin, Prof. Van-Dinh Nguyen).
 
-<h3 align="center">A passionate student from VinUni </h3>
+[Portfolio](https://phucngvinuni.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=cxER9pEAAAAJ) · [LinkedIn](https://www.linkedin.com/in/phuc-nguyen-a0150a26b/) · [Email](mailto:23phuc.nh@vinuni.edu.vn)
 
-<br/>
+---
 
-<div align="center">
- 
- 🔭 I’m currently working on **Smart aquaculture**
- 
- 🌱 I’m currently learning **...**
+## Research Interests
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:23phuc.nh@vinuni.edu.vn">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/phuc-nguyen-a0150a26b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-</div>
+- **Wireless Sensing** (Wi-Fi CSI & Thermal)
+- **Cross-Environment Representation Learning**
+- **Task-Oriented Semantic Communications**
+- **Edge AI / Embedded Systems**
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=python,cpp,c,matlab" /><br>
-</div>
+---
 
-<br/>
-<hr/>
+## Selected Publications & Open-Source Code
 
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/phucngvinuni/phucngvinuni/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
-</div>
+| Work | Venue & Authorship | Links |
+| :--- | :--- | :--- |
+| **SemPose-Fi** | *IEEE INFOCOM 2027* (Accepted, 1st author) | [Project Page](https://phucngvinuni.github.io/SemPose-Fi/) · [Code](https://github.com/phucngvinuni/SemPose-Fi) |
+| **TinySense+** | *IEEE TMC* (Under Review, 1st author — journal extension building on *TinySense*, Gian et al., IEEE PerCom 2026) | [Project Page](https://phucngvinuni.github.io/TinySense/) · [arXiv v2](https://arxiv.org/abs/2601.15838v2) · [Code](https://github.com/phucngvinuni/TinySensePlus) |
+| **C-MambaPose** | *IEEE RIVF 2026* (Accepted, 1st author) | [arXiv](https://arxiv.org/abs/2606.13700) · [Code](https://github.com/phucngvinuni/cmampose) |
+| **FISHER** | *IEEE TCSVT* (Major Revision, co-1st author) | [Project Page](https://phucngvinuni.github.io/FISHER/) · [arXiv](https://arxiv.org/abs/2607.20523) · [Code](https://github.com/phucngvinuni/FISHER) |
+| **AquaSC** | *IEEE TETCI* (Major Revision, 1st author) | [Code](https://github.com/phucngvinuni/AquaSC-release) |
+| **DAC-JSCC** | Hardware-in-the-loop Deep JSCC VLC prototype | [Code & Demo](https://github.com/phucngvinuni/DAC-JSCC) |
 
-<hr/>
+> **Note:** *TinySense+* ([arXiv:2601.15838v2](https://arxiv.org/abs/2601.15838v2)) is a journal extension building on *TinySense* (Gian et al., *IEEE PerCom 2026*, `v1`).
 
+---
 
-<br/>
+## Education & Affiliations
+
+- **VinUniversity** — Final-year B.Sc. ECE Student (Rank #1, Cohort 4)
+- **HKU AIoT Lab** — Former Research Intern (Prof. Chenshu Wu)
+- **ICCL Lab (VinUniversity & Trinity College Dublin)** — Undergrad RA (Prof. Van-Dinh Nguyen)
+
+---
+
+For the complete publication list and CV, visit [phucngvinuni.github.io](https://phucngvinuni.github.io/).
