@@ -1,6 +1,6 @@
 # Nguyen Hong Phuc
 
-Final-year B.Sc. ECE Student (Rank #1, Cohort 4) at **VinUniversity** | Former Research Intern at **HKU AIoT Lab** (Prof. Chenshu Wu) | Undergrad RA at **ICCL Lab** (VinUniversity & Trinity College Dublin, Prof. Van-Dinh Nguyen).
+Final-year B.Sc. ECE Student at **VinUniversity** | Former Research Intern at **HKU AIoT Lab** (Prof. Chenshu Wu) | Undergrad RA at **ICCL Lab** (VinUniversity & Trinity College Dublin, Prof. Van-Dinh Nguyen).
 
 [Portfolio](https://phucngvinuni.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=cxER9pEAAAAJ) · [LinkedIn](https://www.linkedin.com/in/phuc-nguyen-a0150a26b/) · [Email](mailto:23phuc.nh@vinuni.edu.vn)
 
