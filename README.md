@@ -20,10 +20,10 @@ Final-year B.Sc. ECE Student at **VinUniversity** | Former Research Intern at **
 | Work | Venue & Authorship | Links |
 | :--- | :--- | :--- |
 | **SemPose-Fi** | *IEEE INFOCOM 2027* (Accepted, 1st author) | [Project Page](https://phucngvinuni.github.io/SemPose-Fi/) · [Code](https://github.com/phucngvinuni/SemPose-Fi) |
-| **TinySense+** | *IEEE TMC* (Under Review, 1st author — journal extension building on *TinySense*, Gian et al., IEEE PerCom 2026) | [Project Page](https://phucngvinuni.github.io/TinySense/) · [arXiv v2](https://arxiv.org/abs/2601.15838v2) · [Code](https://github.com/phucngvinuni/TinySensePlus) |
+| **TinySense+** | (Under Review, 1st author — journal extension building on *TinySense*, Gian et al., IEEE PerCom 2026) | [Project Page](https://phucngvinuni.github.io/TinySense/) · [arXiv v2](https://arxiv.org/abs/2601.15838v2) · [Code](https://github.com/phucngvinuni/TinySensePlus) |
 | **C-MambaPose** | *IEEE RIVF 2026* (Accepted, 1st author) | [arXiv](https://arxiv.org/abs/2606.13700) · [Code](https://github.com/phucngvinuni/cmampose) |
-| **FISHER** | *IEEE TCSVT* (Major Revision, co-1st author) | [Project Page](https://phucngvinuni.github.io/FISHER/) · [arXiv](https://arxiv.org/abs/2607.20523) · [Code](https://github.com/phucngvinuni/FISHER) |
-| **AquaSC** | *IEEE TETCI* (Major Revision, 1st author) | [Code](https://github.com/phucngvinuni/AquaSC-release) |
+| **FISHER** | (Major Revision, co-1st author) | [Project Page](https://phucngvinuni.github.io/FISHER/) · [arXiv](https://arxiv.org/abs/2607.20523) · [Code](https://github.com/phucngvinuni/FISHER) |
+| **AquaSC** | (Major Revision, 1st author) | [Code](https://github.com/phucngvinuni/AquaSC-release) |
 | **DAC-JSCC** | Hardware-in-the-loop Deep JSCC VLC prototype | [Code & Demo](https://github.com/phucngvinuni/DAC-JSCC) |
 
 > **Note:** *TinySense+* ([arXiv:2601.15838v2](https://arxiv.org/abs/2601.15838v2)) is a journal extension building on *TinySense* (Gian et al., *IEEE PerCom 2026*, `v1`).
